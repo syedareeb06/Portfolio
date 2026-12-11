@@ -26,8 +26,8 @@ export interface ProjectItem {
 export const GITHUB_PROFILE = {
   username: "syedareeb06",
   url: "https://github.com/syedareeb06",
-  publicReposCount: 20,
-  liveDeploymentsCount: 16,
+  publicReposCount: 21,
+  liveDeploymentsCount: 17,
   languagesCount: 12,
 };
 
@@ -79,6 +79,23 @@ export const FRAMEWORKS_AND_TOOLS: Array<{
 ];
 
 export const PROJECTS: ProjectItem[] = [
+  {
+    id: "portfolio",
+    title: "Developer Portfolio",
+    repoName: "Portfolio",
+    category: "Full-Stack & Web",
+    tag: "React · WebGL2 · ReactBits",
+    accent: "--color-accent",
+    rotate: "-rotate-1",
+    featured: true,
+    summary:
+      "Interactive developer portfolio with ReactBits WebGL2 animations (CrystalizedBall, DotField, SwarmCursor) and all GitHub repos & languages.",
+    description:
+      "Built with React 19, TypeScript, Tailwind CSS v4, OGL, Motion, GSAP, and Lenis. Features an interactive WebGL2 DotField background, crackling CrystalizedBall orb, fluid SwarmCursor + custom dot-and-ring cursor, and a filterable catalog of all GitHub repositories.",
+    languages: ["TypeScript", "CSS", "HTML", "JavaScript"],
+    repoUrl: "https://github.com/syedareeb06/Portfolio",
+    liveUrl: "https://syedareeb06.github.io/Portfolio/",
+  },
   {
     id: "shop-management",
     title: "ShopKhata (ShopFlow Pro)",
