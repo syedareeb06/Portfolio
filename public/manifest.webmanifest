@@ -1,0 +1,10 @@
+{
+  "name": "Syed Areeb Affan — Full-Stack Developer & AI Enthusiast",
+  "short_name": "Areeb",
+  "description": "Portfolio of Syed Areeb Affan showcasing full-stack web applications, Generative AI projects, blockchain systems, and open-source GitHub repositories.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#221b3d",
+  "theme_color": "#221b3d",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
