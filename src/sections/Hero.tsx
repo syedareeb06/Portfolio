@@ -119,7 +119,7 @@ export function Hero() {
               className="pointer-events-none relative z-10 w-[78%] max-w-xs"
             >
               <img
-                src="/img/hero-character-cutout.png"
+                src="./img/hero-character-cutout.png"
                 alt="Illustrated cartoon portrait of Areeb holding a laptop"
                 className="relative z-10 w-full drop-shadow-[0_20px_35px_rgba(0,0,0,0.6)]"
               />

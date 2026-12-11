@@ -39,7 +39,7 @@ export function Footer() {
             syedareebsaa@gmail.com
           </MagneticButton>
           <a
-            href="/Syed_Areeb_Affan_Resume.docx"
+            href="./Syed_Areeb_Affan_Resume.docx"
             download="Syed_Areeb_Affan_Resume.docx"
             data-cursor="grow"
             className="flex items-center gap-2 rounded-full border-2 border-(--color-ink)/25 px-8 py-4 font-display text-sm font-extrabold text-(--color-ink) transition-colors hover:border-(--color-accent) hover:text-(--color-accent)"
